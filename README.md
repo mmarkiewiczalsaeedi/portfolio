@@ -2,6 +2,8 @@
 
 Portfolio site from the MIT xPRO programme Full Stack Development with MERN, built with HTML, CSS and Bootstrap.
 
+![Screenshot](screenshot.jpg)
+
 **Live:** https://mmarkiewiczalsaeedi.github.io/portfolio/
 
 ## Projects
