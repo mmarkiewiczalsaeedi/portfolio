@@ -2,16 +2,16 @@
 
 Portfolio site from the MIT xPRO programme Full Stack Development with MERN, built with HTML, CSS and Bootstrap.
 
-**Live:** https://mmarkiewiczalsaeedi.github.io/MIT_Portfolio_Project/
+**Live:** https://mmarkiewiczalsaeedi.github.io/portfolio/
 
 ## Projects
 
 | Project | Live | Code |
 | --- | --- | --- |
-| PacMen | [Open](https://mmarkiewiczalsaeedi.github.io/Module_7_PacMan_Exercise/) | [Repository](https://github.com/mmarkiewiczalsaeedi/Module_7_PacMan_Exercise) |
-| Eyes | [Open](https://mmarkiewiczalsaeedi.github.io/Module_8_Eye_Exercise/) | [Repository](https://github.com/mmarkiewiczalsaeedi/Module_8_Eye_Exercise) |
-| Bus Tracker | [Open](https://mmarkiewiczalsaeedi.github.io/Module_9_RealTimeBusTracker_Exercise/) | [Repository](https://github.com/mmarkiewiczalsaeedi/Module_9_RealTimeBusTracker_Exercise) |
-| Banking app | | [Repository](https://github.com/mmarkiewiczalsaeedi/bad-bank) |
+| PacMan Animation | [Open](https://mmarkiewiczalsaeedi.github.io/pacman-animation/) | [Repository](https://github.com/mmarkiewiczalsaeedi/pacman-animation) |
+| Following Eyes | [Open](https://mmarkiewiczalsaeedi.github.io/following-eyes/) | [Repository](https://github.com/mmarkiewiczalsaeedi/following-eyes) |
+| Bus Tracker | [Open](https://mmarkiewiczalsaeedi.github.io/bus-tracker/) | [Repository](https://github.com/mmarkiewiczalsaeedi/bus-tracker) |
+| Demo Bank | | [Repository](https://github.com/mmarkiewiczalsaeedi/demo-bank) |
 
 ## Run locally
 
