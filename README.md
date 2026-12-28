@@ -11,7 +11,6 @@ Portfolio site from the MIT xPRO programme Full Stack Development with MERN, bui
 | PacMan Animation | [Open](https://mmarkiewiczalsaeedi.github.io/pacman-animation/) | [Repository](https://github.com/mmarkiewiczalsaeedi/pacman-animation) |
 | Following Eyes | [Open](https://mmarkiewiczalsaeedi.github.io/following-eyes/) | [Repository](https://github.com/mmarkiewiczalsaeedi/following-eyes) |
 | Bus Tracker | [Open](https://mmarkiewiczalsaeedi.github.io/bus-tracker/) | [Repository](https://github.com/mmarkiewiczalsaeedi/bus-tracker) |
-| Demo Bank | | [Repository](https://github.com/mmarkiewiczalsaeedi/demo-bank) |
 
 ## Run locally
 
